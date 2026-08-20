@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Harshit Baliyan | Developer & Creative</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* ===== DESKTOP PORTFOLIO ADDITIONS ===== */
+
+body{
+  scroll-behavior:smooth;
+}
+
+section{
+  scroll-margin-top:90px;
+}
+
+.hero{
+  min-height:calc(100vh - 78px);
+}
+
+.hero h1{
+  max-width:900px;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+  margin-top:45px;
+}
+
+.stat{
+  padding:22px;
+  text-align:center;
+}
+
+.stat strong{
+  display:block;
+  font-family:"Space Grotesk";
+  font-size:30px;
+  background:linear-gradient(100deg,#fff,#8c74ff,#45d5ff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.stat span{
+  color:#77809e;
+  font-size:11px;
+}
+
+.about-layout{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+  margin-top:45px;
+}
+
+.about-main{
+  padding:40px;
+}
+
+.about-main h3{
+  font-family:"Space Grotesk";
+  font-size:30px;
+  margin-bottom:18px;
+}
+
+.about-main p{
+  color:var(--muted);
+  line-height:1.9;
+  font-size:14px;
+}
+
+.detail-list{
+  margin-top:25px;
+  display:grid;
+  gap:12px;
+}
+
+.detail{
+  display:flex;
+  justify-content:space-between;
+  padding:13px 0;
+  border-bottom:1px solid rgba(130,150,255,.12);
+  font-size:13px;
+}
+
+.detail span:first-child{
+  color:#68739b;
+}
+
+.detail span:last-child{
+  color:#e7eaff;
+}
+
+.skill-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  margin-top:45px;
+}
+
+.skill{
+  padding:25px;
+  min-height:160px;
+}
+
+.skill-icon{
+  width:42px;
+  height:42px;
+  display:grid;
+  place-items:center;
+  border-radius:12px;
+  background:rgba(91,99,255,.12);
+  border:1px solid rgba(105,130,255,.2);
+  margin-bottom:20px;
+}
+
+.skill h3{
+  font-size:16px;
+  margin-bottom:8px;
+}
+
+.skill p{
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.6;
+}
+
+.work-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+  margin-top:45px;
+}
+
+.work-card{
+  padding:32px;
+}
+
+.work-card .year{
+  color:#6179cf;
+  font-size:11px;
+  letter-spacing:2px;
+}
+
+.work-card h3{
+  margin:15px 0 10px;
+  font-size:24px;
+  font-family:"Space Grotesk";
+}
+
+.work-card p{
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+}
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  margin-top:45px;
+}
+
+.project-card{
+  min-height:330px;
+  padding:28px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  position:relative;
+  overflow:hidden;
+}
+
+.project-card:before{
+  content:"";
+  position:absolute;
+  width:230px;
+  height:230px;
+  right:-90px;
+  top:-90px;
+  border-radius:50%;
+  background:rgba(105,75,255,.25);
+  filter:blur(35px);
+}
+
+.project-card>*{
+  position:relative;
+}
+
+.project-number{
+  color:#647be0;
+  font-size:10px;
+  letter-spacing:2px;
+}
+
+.project-card h3{
+  font-family:"Space Grotesk";
+  font-size:27px;
+  margin:12px 0;
+}
+
+.project-card p{
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+}
+
+.project-link{
+  margin-top:22px;
+  color:#7ebcff;
+  font-size:12px;
+}
+
+.creative-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:18px;
+  margin-top:45px;
+}
+
+.creative-card{
+  min-height:280px;
+  padding:35px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+}
+
+.creative-card h3{
+  font-family:"Space Grotesk";
+  font-size:30px;
+  margin:12px 0;
+}
+
+.creative-card p{
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+}
+
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  margin-top:45px;
+}
+
+.service{
+  padding:30px;
+}
+
+.service h3{
+  font-family:"Space Grotesk";
+  margin:18px 0 10px;
+  font-size:20px;
+}
+
+.service p{
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+}
+
+.resume-box{
+  margin-top:45px;
+  padding:55px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:30px;
+}
+
+.resume-box h3{
+  font-family:"Space Grotesk";
+  font-size:32px;
+}
+
+.resume-box p{
+  color:var(--muted);
+  margin-top:8px;
+  font-size:13px;
+}
+
+.contact-section{
+  padding-bottom:130px;
+}
+
+.contact-box{
+  padding:70px;
+}
+
+.contact-box h2{
+  font-family:"Space Grotesk";
+  font-size:clamp(40px,6vw,70px);
+  letter-spacing:-3px;
+}
+
+.contact-box p{
+  color:var(--muted);
+  max-width:600px;
+  margin:20px auto 30px;
+  line-height:1.8;
+}
+
+.contact-actions{
+  display:flex;
+  justify-content:center;
+  gap:13px;
+  flex-wrap:wrap;
+}
+
+/* desktop only */
+@media(min-width:901px){
+  .navlinks{
+    max-width:850px;
+  }
+}
+
+/* tablet */
+@media(max-width:900px){
+  .stats{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .about-layout,
+  .work-grid,
+  .creative-grid{
+    grid-template-columns:1fr;
+  }
+
+  .skill-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .project-grid,
+  .service-grid{
+    grid-template-columns:1fr 1fr;
+  }
+}
+
+/* mobile */
+@media(max-width:560px){
+  .stats{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .skill-grid,
+  .project-grid,
+  .service-grid{
+    grid-template-columns:1fr;
+  }
+
+  .about-main,
+  .work-card,
+  .creative-card,
+  .service{
+    padding:25px;
+  }
+
+  .resume-box{
+    padding:35px 25px;
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .contact-box{
+    padding:40px 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+<a class="logo" href="#home">HARSHIT<span>.</span></a>
+
+<div class="navlinks">
+<a class="active" href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#working">Working</a>
+<a href="#projects">Projects</a>
+<a href="#creative">Creative</a>
+<a href="#services">Services</a>
+<a href="#resume">Resume</a>
+<a href="#contact">Contact</a>
+</div>
+
+<a class="nav-btn" href="#contact">Let's Talk ↗</a>
+</nav>
+
+
+<!-- ================= HOME ================= -->
+
+<main id="home">
+
+<section class="container hero">
+
+<div>
+
+<div class="badge">
+✦ STUDENT • DEVELOPER • CREATIVE
+</div>
+
+<h1>
+Harshit<br>
+<span class="gradient">Baliyan.</span>
+</h1>
+
+<h2>
+Software Developer × AI Enthusiast × Creative Designer
+</h2>
+
+<p>
+I'm Harshit Baliyan — a young technology enthusiast focused on
+software development, artificial intelligence, web development
+and creative digital work. I enjoy turning ideas into real
+projects and continuously learning new technologies.
+</p>
+
+<div class="buttons">
+
+<a class="btn primary" href="#projects">
+Explore My Work ↗
+</a>
+
+<a class="btn" href="#about">
+About Me
+</a>
+
+<a class="btn" href="#contact">
+Contact Me
+</a>
+
+</div>
+
+</div>
+
+
+<div class="hero-art">
+
+<div class="avatar-ring">
+<div class="avatar">HB</div>
+</div>
+
+<div class="float-card float-one">
+AI & TECHNOLOGY
+<strong>Building the Future</strong>
+</div>
+
+<div class="float-card float-two">
+CREATIVE
+<strong>Design • Edit • Create</strong>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= STATS ================= -->
+
+<section class="container">
+
+<div class="stats">
+
+<div class="stat glass">
+<strong>AI</strong>
+<span>EXPLORATION</span>
+</div>
+
+<div class="stat glass">
+<strong>WEB</strong>
+<span>DEVELOPMENT</span>
+</div>
+
+<div class="stat glass">
+<strong>DESIGN</strong>
+<span>CREATIVE WORK</span>
+</div>
+
+<div class="stat glass">
+<strong>BUILD</strong>
+<span>PROJECT MINDSET</span>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="container">
+
+<div class="section-label">01 — ABOUT ME</div>
+
+<h2 class="section-title">
+Curious mind.<br>
+<span class="gradient">Constant builder.</span>
+</h2>
+
+<p class="section-sub">
+Technology and creativity are the two areas that drive my learning.
+I like experimenting with ideas, building projects and understanding
+how modern digital products work.
+</p>
+
+
+<div class="about-layout">
+
+<div class="about-main glass">
+
+<h3>Who I Am</h3>
+
+<p>
+I'm Harshit Baliyan, an aspiring software developer and creative
+technology enthusiast. My interests cover artificial intelligence,
+software development, web development, cybersecurity concepts,
+video editing and graphic design.
+</p>
+
+<p style="margin-top:18px">
+Instead of only learning theory, I enjoy building practical projects,
+experimenting with different technologies and improving my skills
+through real-world work.
+</p>
+
+</div>
+
+
+<div class="about-main glass">
+
+<h3>Profile</h3>
+
+<div class="detail-list">
+
+<div class="detail">
+<span>Name</span>
+<span>Harshit Baliyan</span>
+</div>
+
+<div class="detail">
+<span>Focus</span>
+<span>Technology & Creativity</span>
+</div>
+
+<div class="detail">
+<span>Interests</span>
+<span>AI • Web • Software</span>
+</div>
+
+<div class="detail">
+<span>Creative</span>
+<span>Video • Graphic Design</span>
+</div>
+
+<div class="detail">
+<span>Mindset</span>
+<span>Learn • Build • Improve</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= EDUCATION ================= -->
+
+<section id="education" class="container">
+
+<div class="section-label">02 — EDUCATION</div>
+
+<h2 class="section-title">
+My learning<br>
+<span class="gradient">journey.</span>
+</h2>
+
+<p class="section-sub">
+My academic journey is combined with independent technical learning.
+</p>
+
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<small>CURRENT</small>
+
+<h3>Class 11 — Higher Secondary Education</h3>
+
+<p>
+Currently continuing higher secondary education while developing
+technical knowledge and exploring future opportunities in technology
+and software development.
+</p>
+
+</div>
+
+
+<div class="timeline-item">
+
+<small>TECHNICAL LEARNING</small>
+
+<h3>Independent Technology Development</h3>
+
+<p>
+Learning programming, web development, artificial intelligence,
+software development, Linux environments and cybersecurity concepts
+through hands-on experimentation.
+</p>
+
+</div>
+
+
+<div class="timeline-item">
+
+<small>CREATIVE DEVELOPMENT</small>
+
+<h3>Design & Video Editing</h3>
+
+<p>
+Developing creative skills in graphic design, thumbnails,
+digital branding, visual content and video editing.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills" class="container">
+
+<div class="section-label">03 — SKILLS</div>
+
+<h2 class="section-title">
+Technology ×<br>
+<span class="gradient">Creativity.</span>
+</h2>
+
+<p class="section-sub">
+A combination of technical knowledge, emerging technology interests
+and creative abilities.
+</p>
+
+
+<div class="skill-grid">
+
+<div class="skill glass">
+<div class="skill-icon">AI</div>
+<h3>Artificial Intelligence</h3>
+<p>AI applications, AI APIs, LLM concepts and intelligent digital products.</p>
+</div>
+
+<div class="skill glass">
+<div class="skill-icon">WEB</div>
+<h3>Web Development</h3>
+<p>Modern websites, responsive layouts, JavaScript and web interfaces.</p>
+</div>
+
+<div class="skill glass">
+<div class="skill-icon">DEV</div>
+<h3>Programming</h3>
+<p>Learning programming through practical projects and experiments.</p>
+</div>
+
+<div class="skill glass">
+<div class="skill-icon">APP</div>
+<h3>Software Development</h3>
+<p>Building application concepts and useful digital products.</p>
+</div>
+
+<div class="skill glass">
+<div class="skill-icon">SEC</div>
+<h3>Cybersecurity</h3>
+<p>Exploring Linux environments, security concepts and ethical technology.</p>
+</div>
+
+<div class="skill glass">
+<div class="skill-icon">VID</div>
+<h3>Video Editing</h3>
+<p>Short-form content, transitions, storytelling and visual editing.</p>
+</div>
+
+<div class="skill glass">
+<div class="skill-icon">GFX</div>
+<h3>Graphic Design</h3>
+<p>Thumbnails, posters, branding and digital visual content.</p>
+</div>
+
+<div class="skill glass">
+<div class="skill-icon">UI</div>
+<h3>UI & Visual Design</h3>
+<p>Creating modern interfaces with clean visual presentation.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= WORKING ================= -->
+
+<section id="working" class="container">
+
+<div class="section-label">04 — WORKING</div>
+
+<h2 class="section-title">
+Learning by<br>
+<span class="gradient">building.</span>
+</h2>
+
+<p class="section-sub">
+My current work revolves around independent projects, experimentation
+and developing a strong technology portfolio.
+</p>
+
+
+<div class="work-grid">
+
+<div class="work-card glass">
+
+<div class="year">CURRENT • INDEPENDENT</div>
+
+<h3>Software & Web Development</h3>
+
+<p>
+Building websites and application concepts while learning modern
+development workflows, frontend technologies and deployment.
+</p>
+
+</div>
+
+
+<div class="work-card glass">
+
+<div class="year">CURRENT • AI</div>
+
+<h3>Artificial Intelligence</h3>
+
+<p>
+Exploring AI tools, APIs, chatbot concepts and ways artificial
+intelligence can be integrated into useful digital products.
+</p>
+
+</div>
+
+
+<div class="work-card glass">
+
+<div class="year">PROJECT BASED</div>
+
+<h3>Digital Products</h3>
+
+<p>
+Experimenting with ideas such as AI assistants, knowledge platforms
+and other technology-focused digital products.
+</p>
+
+</div>
+
+
+<div class="work-card glass">
+
+<div class="year">CREATIVE</div>
+
+<h3>Video & Graphic Design</h3>
+
+<p>
+Creating visual content, thumbnails, graphics and edited videos
+for digital platforms and personal projects.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="container">
+
+<div class="section-label">05 — PROJECTS</div>
+
+<h2 class="section-title">
+Things I've<br>
+<span class="gradient">built.</span>
+</h2>
+
+<p class="section-sub">
+Selected technology and creative projects.
+</p>
+
+
+<div class="project-grid">
+
+<div class="project-card glass">
+
+<div class="project-number">01 • AI PRODUCT</div>
+
+<h3>Darkon AI</h3>
+
+<p>
+An AI assistant and digital product concept focused on
+providing a modern conversational experience.
+</p>
+
+<a class="project-link" href="#contact">
+Project Details ↗
+</a>
+
+</div>
+
+
+<div class="project-card glass">
+
+<div class="project-number">02 • KNOWLEDGE</div>
+
+<h3>HarshPedia</h3>
+
+<p>
+A knowledge and information platform concept designed
+around discovering and exploring useful information.
+</p>
+
+<a class="project-link" href="#contact">
+Project Details ↗
+</a>
+
+</div>
+
+
+<div class="project-card glass">
+
+<div class="project-number">03 • WEB</div>
+
+<h3>Personal Portfolio</h3>
+
+<p>
+A professional digital portfolio combining technology,
+personal branding and creative presentation.
+</p>
+
+<a class="project-link" href="#contact">
+Project Details ↗
+</a>
+
+</div>
+
+
+<div class="project-card glass">
+
+<div class="project-number">04 • AI</div>
+
+<h3>AI Experiments</h3>
+
+<p>
+Experiments with AI APIs, chatbot systems and
+AI-powered web interfaces.
+</p>
+
+<a class="project-link" href="#contact">
+Project Details ↗
+</a>
+
+</div>
+
+
+<div class="project-card glass">
+
+<div class="project-number">05 • SOFTWARE</div>
+
+<h3>Application Concepts</h3>
+
+<p>
+Exploring ideas for useful software products and
+mobile-friendly digital applications.
+</p>
+
+<a class="project-link" href="#contact">
+Project Details ↗
+</a>
+
+</div>
+
+
+<div class="project-card glass">
+
+<div class="project-number">06 • CREATIVE</div>
+
+<h3>Digital Design Projects</h3>
+
+<p>
+Creative graphics, branding concepts, thumbnails
+and visual experiments.
+</p>
+
+<a class="project-link" href="#creative">
+View Creative Work ↗
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= CREATIVE ================= -->
+
+<section id="creative" class="container">
+
+<div class="section-label">06 — CREATIVE WORK</div>
+
+<h2 class="section-title">
+Code meets<br>
+<span class="gradient">creativity.</span>
+</h2>
+
+<p class="section-sub">
+Technology is only one side of what I enjoy building.
+Visual creativity is another.
+</p>
+
+
+<div class="creative-grid">
+
+<div class="creative-card glass">
+
+<div class="project-number">VIDEO EDITING</div>
+
+<h3>Video Editing</h3>
+
+<p>
+Short-form videos, social content, transitions, visual storytelling
+and creative edits designed to make content more engaging.
+</p>
+
+</div>
+
+
+<div class="creative-card glass">
+
+<div class="project-number">GRAPHIC DESIGN</div>
+
+<h3>Graphic Design</h3>
+
+<p>
+Thumbnails, posters, banners, social media creatives, digital
+branding and visual concepts.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section id="services" class="container">
+
+<div class="section-label">07 — SERVICES</div>
+
+<h2 class="section-title">
+Ideas into<br>
+<span class="gradient">experiences.</span>
+</h2>
+
+<p class="section-sub">
+Areas where my technical and creative skills can be applied.
+</p>
+
+
+<div class="service-grid">
+
+<div class="service glass">
+<div class="card-number">01</div>
+<h3>Website Development</h3>
+<p>Modern responsive websites, landing pages and personal portfolios.</p>
+</div>
+
+<div class="service glass">
+<div class="card-number">02</div>
+<h3>AI Integration</h3>
+<p>AI-powered interfaces, chatbot concepts and intelligent web experiences.</p>
+</div>
+
+<div class="service glass">
+<div class="card-number">03</div>
+<h3>UI & Visual Design</h3>
+<p>Clean futuristic interfaces and technology-focused visual experiences.</p>
+</div>
+
+<div class="service glass">
+<div class="card-number">04</div>
+<h3>Video Editing</h3>
+<p>Creative video editing for social media and digital content.</p>
+</div>
+
+<div class="service glass">
+<div class="card-number">05</div>
+<h3>Graphic Design</h3>
+<p>Thumbnails, posters, banners and digital graphics.</p>
+</div>
+
+<div class="service glass">
+<div class="card-number">06</div>
+<h3>Digital Products</h3>
+<p>Concept development and experimentation for new software products.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= RESUME ================= -->
+
+<section id="resume" class="container">
+
+<div class="section-label">08 — RESUME</div>
+
+<h2 class="section-title">
+Professional<br>
+<span class="gradient">profile.</span>
+</h2>
+
+
+<div class="resume-box glass">
+
+<div>
+
+<h3>Harshit Baliyan</h3>
+
+<p>
+Software Developer • AI Enthusiast • Web Developer •
+Video Editor • Graphic Designer
+</p>
+
+</div>
+
+<a class="btn primary" href="#contact">
+Request Resume ↗
+</a>
+
+</div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="container contact-section">
+
+<div class="section-label">09 — CONTACT</div>
+
+<div class="contact-box glass" style="text-align:center">
+
+<h2>
+Let's build<br>
+<span class="gradient">something.</span>
+</h2>
+
+<p>
+Have an idea, project or collaboration in mind?
+I'm always interested in learning, creating and exploring
+new technology-focused ideas.
+</p>
+
+
+<div class="contact-actions">
+
+<a class="btn primary" href="mailto:harshitbaliyan687@gmail.com">
+Send Email ↗
+</a>
+
+<a class="btn" href="#projects">
+View Projects
+</a>
+
+<a class="btn" href="#home">
+Back to Top ↑
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<footer>
+
+<span>HARSHIT BALIYAN</span>
+
+<span>
+SOFTWARE • AI • WEB • DESIGN • VIDEO
+</span>
+
+</footer>
+
+</body>
+</html>
